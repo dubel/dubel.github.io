@@ -3,14 +3,14 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Zombies Game (build 20261208202552)</title>
+        <title>Zombies Game (build 20261210204031)</title>
         <script src="wasm_exec.js"></script>
         <script>
             window.addEventListener("DOMContentLoaded", async () => {
                 const go = new Go();
 
                 try {
-                    const response = await fetch("zombies.wasm?v=20261208202552");
+                    const response = await fetch("zombies.wasm?v=20261210204031");
                     const result = await WebAssembly.instantiateStreaming(
                         response,
                         go.importObject,
